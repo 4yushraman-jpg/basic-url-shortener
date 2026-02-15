@@ -1,0 +1,6 @@
+urls.db
+
+*.exe
+*.dll
+
+.vscode/
